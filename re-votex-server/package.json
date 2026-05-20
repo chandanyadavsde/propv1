@@ -1,0 +1,21 @@
+{
+  "name": "re-votex-server",
+  "version": "0.1.0",
+  "description": "Re-Votex backend — Sorigin Proposal Studio API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.1",
+    "morgan": "^1.10.0",
+    "zod": "^3.23.8"
+  }
+}

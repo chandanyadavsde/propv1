@@ -1,0 +1,277 @@
+- generic [ref=e51]:
+  - generic [ref=e52]:
+    - generic [ref=e53]:
+      - img "Sorigin" [ref=e54]
+      - generic [ref=e55]: Proposal Studio
+    - generic [ref=e56]:
+      - img [ref=e57]
+      - 'textbox "Search by customer, project, proposal #…" [ref=e60]'
+      - generic [ref=e61]: ⌘K
+    - button "Settings" [ref=e62] [cursor=pointer]:
+      - img [ref=e63]
+    - generic [ref=e66]:
+      - generic [ref=e67]: NS
+      - generic [ref=e68]:
+        - generic [ref=e69]: Neel Shah
+        - generic [ref=e70]: EPC · Solar BD
+      - button "Sign out" [ref=e71] [cursor=pointer]:
+        - img [ref=e72]
+  - generic [ref=e75]:
+    - generic [ref=e76]:
+      - generic [ref=e78]:
+        - generic [ref=e79]: Good afternoon, Neel.
+        - generic [ref=e80]: Here's what's moving across your pipeline today.
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - img [ref=e84]
+          - generic [ref=e87]:
+            - generic [ref=e88]: "6"
+            - generic [ref=e89]: Open proposals
+        - generic [ref=e90]:
+          - img [ref=e92]
+          - generic [ref=e94]:
+            - generic [ref=e95]: ₹810.74 Cr
+            - generic [ref=e96]: Pipeline value
+        - generic [ref=e97]:
+          - img [ref=e99]
+          - generic [ref=e102]:
+            - generic [ref=e103]: "5"
+            - generic [ref=e104]: In review or sent
+        - generic [ref=e105]:
+          - img [ref=e107]
+          - generic [ref=e110]:
+            - generic [ref=e111]: "2"
+            - generic [ref=e112]: Expiring within 7d
+        - generic [ref=e113]:
+          - img [ref=e115]
+          - generic [ref=e117]:
+            - generic [ref=e118]: ₹14.85 Cr
+            - generic [ref=e119]: Won this quarter
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - img [ref=e123]
+          - generic [ref=e126]: Your new assignments
+          - button "Create lead" [ref=e127] [cursor=pointer]:
+            - img [ref=e128]
+            - text: Create lead
+        - generic [ref=e130]:
+          - button "All 0" [ref=e131] [cursor=pointer]:
+            - text: All
+            - generic [ref=e132]: "0"
+          - button "Pending 0" [ref=e133] [cursor=pointer]:
+            - text: Pending
+            - generic [ref=e134]: "0"
+          - button "Assigned 0" [ref=e135] [cursor=pointer]:
+            - text: Assigned
+            - generic [ref=e136]: "0"
+          - button "Rejected 0" [ref=e137] [cursor=pointer]:
+            - text: Rejected
+            - generic [ref=e138]: "0"
+        - generic [ref=e139]:
+          - img [ref=e140]
+          - text: No new assignments — your queue is clear.
+      - generic [ref=e142]:
+        - generic [ref=e143]:
+          - button "All 9" [ref=e144] [cursor=pointer]:
+            - text: All
+            - generic [ref=e145]: "9"
+          - button "Open 6" [ref=e146] [cursor=pointer]:
+            - text: Open
+            - generic [ref=e147]: "6"
+          - button "Closed 3" [ref=e148] [cursor=pointer]:
+            - text: Closed
+            - generic [ref=e149]: "3"
+          - button "Mine 0" [ref=e150] [cursor=pointer]:
+            - text: Mine
+            - generic [ref=e151]: "0"
+          - button "Expiring soon 2" [ref=e152] [cursor=pointer]:
+            - text: Expiring soon
+            - generic [ref=e153]: "2"
+        - generic [ref=e154]:
+          - generic [ref=e155]: Group by
+          - combobox [ref=e156] [cursor=pointer]:
+            - option "Customer" [selected]
+            - option "Status"
+            - option "None"
+        - generic [ref=e157]:
+          - generic [ref=e158]: Sort
+          - combobox [ref=e159] [cursor=pointer]:
+            - option "Last updated" [selected]
+            - option "Expiry date"
+            - option "Value"
+            - option "Customer name"
+      - generic [ref=e160]:
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - img [ref=e164]
+              - text: Thermax Limited
+            - generic [ref=e167]: 3 proposals
+            - generic [ref=e168]: ₹184.73 Cr total
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - generic [ref=e171]: Proposal
+              - generic [ref=e172]: Size · Location
+              - generic [ref=e173]: Status
+              - generic [ref=e174]: Value
+            - generic [ref=e175] [cursor=pointer]:
+              - generic [ref=e176]:
+                - generic [ref=e177]: 39.48 MWp Captive Solar — Solapur
+                - generic [ref=e178]: SRESPL / 25 / S / MH / 042
+              - generic [ref=e179]:
+                - generic [ref=e180]: 39.48 MWp
+                - generic [ref=e181]: Maharashtra
+              - generic [ref=e183]: In review
+              - generic [ref=e185]:
+                - generic [ref=e186]: ₹130.28 Cr
+                - generic [ref=e187]: edited 2 min ago
+              - img [ref=e189]
+            - generic [ref=e191] [cursor=pointer]:
+              - generic [ref=e192]:
+                - generic [ref=e193]: 12 MWp Group Captive — Pune
+                - generic [ref=e194]: SRESPL / 25 / S / MH / 039
+              - generic [ref=e195]:
+                - generic [ref=e196]: 12 MWp
+                - generic [ref=e197]: Maharashtra
+              - generic [ref=e199]: Sent
+              - generic [ref=e201]:
+                - generic [ref=e202]: ₹39.60 Cr
+                - generic [ref=e203]: edited 6 days ago
+              - img [ref=e205]
+            - generic [ref=e207] [cursor=pointer]:
+              - generic [ref=e208]:
+                - generic [ref=e209]: 4.5 MWp Rooftop — Chinchwad
+                - generic [ref=e210]: SRESPL / 25 / S / MH / 031
+              - generic [ref=e211]:
+                - generic [ref=e212]: 4.5 MWp
+                - generic [ref=e213]: Maharashtra
+              - generic [ref=e215]: Won
+              - generic [ref=e217]:
+                - generic [ref=e218]: ₹14.85 Cr
+                - generic [ref=e219]: edited 3 weeks ago
+              - img [ref=e221]
+        - generic [ref=e223]:
+          - generic [ref=e224]:
+            - generic [ref=e225]:
+              - img [ref=e226]
+              - text: Asian Paints
+            - generic [ref=e229]: 1 proposal
+            - generic [ref=e230]: ₹20.46 Cr total
+          - generic [ref=e231]:
+            - generic [ref=e232]:
+              - generic [ref=e233]: Proposal
+              - generic [ref=e234]: Size · Location
+              - generic [ref=e235]: Status
+              - generic [ref=e236]: Value
+            - generic [ref=e237] [cursor=pointer]:
+              - generic [ref=e238]:
+                - generic [ref=e239]: 6.2 MWp Open Access — Khandala
+                - generic [ref=e240]: SRESPL / 25 / S / MH / 041
+              - generic [ref=e241]:
+                - generic [ref=e242]: 6.2 MWp
+                - generic [ref=e243]: Maharashtra
+              - generic [ref=e245]: In review
+              - generic [ref=e247]:
+                - generic [ref=e248]: ₹20.46 Cr
+                - generic [ref=e249]: edited 5 hours ago
+              - img [ref=e251]
+        - generic [ref=e253]:
+          - generic [ref=e254]:
+            - generic [ref=e255]:
+              - img [ref=e256]
+              - text: Larsen & Toubro Ltd
+            - generic [ref=e259]: 2 proposals
+            - generic [ref=e260]: ₹224.40 Cr total
+          - generic [ref=e261]:
+            - generic [ref=e262]:
+              - generic [ref=e263]: Proposal
+              - generic [ref=e264]: Size · Location
+              - generic [ref=e265]: Status
+              - generic [ref=e266]: Value
+            - generic [ref=e267] [cursor=pointer]:
+              - generic [ref=e268]:
+                - generic [ref=e269]: 60 MWp ISTS Connected — Bhuj
+                - generic [ref=e270]: SRESPL / 25 / S / GJ / 040
+              - generic [ref=e271]:
+                - generic [ref=e272]: 60 MWp
+                - generic [ref=e273]: Gujarat
+              - generic [ref=e275]: In review
+              - generic [ref=e277]:
+                - generic [ref=e278]: ₹198.00 Cr
+                - generic [ref=e279]: edited 1 day ago
+              - img [ref=e281]
+            - generic [ref=e283] [cursor=pointer]:
+              - generic [ref=e284]:
+                - generic [ref=e285]: 8 MWp Floating PV — Powai
+                - generic [ref=e286]: SRESPL / 25 / S / MH / 038
+              - generic [ref=e287]:
+                - generic [ref=e288]: 8 MWp
+                - generic [ref=e289]: Maharashtra
+              - generic [ref=e291]: Draft
+              - generic [ref=e293]:
+                - generic [ref=e294]: ₹26.40 Cr
+                - generic [ref=e295]: edited 4 hours ago
+              - img [ref=e297]
+        - generic [ref=e299]:
+          - generic [ref=e300]:
+            - generic [ref=e301]:
+              - img [ref=e302]
+              - text: JSW Steel
+            - generic [ref=e305]: 2 proposals
+            - generic [ref=e306]: ₹455.40 Cr total
+          - generic [ref=e307]:
+            - generic [ref=e308]:
+              - generic [ref=e309]: Proposal
+              - generic [ref=e310]: Size · Location
+              - generic [ref=e311]: Status
+              - generic [ref=e312]: Value
+            - generic [ref=e313] [cursor=pointer]:
+              - generic [ref=e314]:
+                - generic [ref=e315]: 120 MWp Captive — Vijayanagar
+                - generic [ref=e316]: SRESPL / 25 / S / KA / 035
+              - generic [ref=e317]:
+                - generic [ref=e318]: 120 MWp
+                - generic [ref=e319]: Karnataka
+              - generic [ref=e321]: Sent
+              - generic [ref=e323]:
+                - generic [ref=e324]: ₹396.00 Cr
+                - generic [ref=e325]: edited 2 weeks ago
+              - img [ref=e327]
+            - generic [ref=e329] [cursor=pointer]:
+              - generic [ref=e330]:
+                - generic [ref=e331]: 18 MWp Captive — Dolvi
+                - generic [ref=e332]: SRESPL / 25 / S / MH / 026
+              - generic [ref=e333]:
+                - generic [ref=e334]: 18 MWp
+                - generic [ref=e335]: Maharashtra
+              - generic [ref=e337]: Expired
+              - generic [ref=e339]:
+                - generic [ref=e340]: ₹59.40 Cr
+                - generic [ref=e341]: edited 6 weeks ago
+              - img [ref=e343]
+        - generic [ref=e345]:
+          - generic [ref=e346]:
+            - generic [ref=e347]:
+              - img [ref=e348]
+              - text: Mahindra & Mahindra
+            - generic [ref=e351]: 1 proposal
+            - generic [ref=e352]: ₹77.00 Cr total
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - generic [ref=e355]: Proposal
+              - generic [ref=e356]: Size · Location
+              - generic [ref=e357]: Status
+              - generic [ref=e358]: Value
+            - generic [ref=e359] [cursor=pointer]:
+              - generic [ref=e360]:
+                - generic [ref=e361]: 22 MWp Captive Hybrid — Chakan
+                - generic [ref=e362]: SRESPL / 25 / S / MH / 029
+              - generic [ref=e363]:
+                - generic [ref=e364]: 22 MWp
+                - generic [ref=e365]: Maharashtra
+              - generic [ref=e367]: Lost
+              - generic [ref=e369]:
+                - generic [ref=e370]: ₹77.00 Cr
+                - generic [ref=e371]: edited 1 month ago
+              - img [ref=e373]
+    - complementary [ref=e375]

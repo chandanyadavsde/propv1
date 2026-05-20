@@ -1,0 +1,46 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - img "Sorigin" [ref=e5]
+    - generic [ref=e6]: Sign in to Sorigin
+    - generic [ref=e7]: Proposal Studio · Internal access only
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]: Email
+        - generic [ref=e11]:
+          - img [ref=e12]
+          - textbox "Email" [ref=e15]: smoketest@sorigin.co
+      - generic [ref=e16]:
+        - generic [ref=e17]: Password
+        - generic [ref=e18]:
+          - img [ref=e19]
+          - textbox "Password" [ref=e22]: wrongpassword
+          - button [ref=e23] [cursor=pointer]:
+            - img [ref=e24]
+      - generic [ref=e27]:
+        - generic [ref=e28] [cursor=pointer]:
+          - checkbox "Stay signed in" [checked] [ref=e29]
+          - generic [ref=e30]: Stay signed in
+        - link "Forgot password?" [ref=e31] [cursor=pointer]:
+          - /url: "#"
+      - alert [ref=e51]: Invalid email or password.
+      - button "Sign in" [ref=e32] [cursor=pointer]:
+        - text: Sign in
+        - img [ref=e52]
+    - generic [ref=e35]:
+      - text: By continuing you agree to Sorigin's
+      - link "acceptable use policy" [ref=e36] [cursor=pointer]:
+        - /url: "#"
+      - text: .
+  - generic [ref=e38]:
+    - generic [ref=e39]: SORIGIN PROPOSAL STUDIO
+    - generic [ref=e40]: From RFP to signed proposal in a single afternoon.
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]: 2,847
+        - generic [ref=e44]: proposals shipped
+      - generic [ref=e45]:
+        - generic [ref=e46]: ₹4,260 Cr
+        - generic [ref=e47]: in pipeline
+      - generic [ref=e48]:
+        - generic [ref=e49]: 9 hrs
+        - generic [ref=e50]: avg time saved per proposal
